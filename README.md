@@ -1,16 +1,104 @@
-<h1 align="center">Hi 👋, I'm Kartik Bhardwaj</h1>
-<h3 align="center">An Aspiring Data Engineer from India</h3>
+# Hi 👋, I'm Kartik Bhardwaj
 
-- 🔭 I’m currently working on [Insurance Analytics Lakehouse Project](https://github.com/KBhardwaj01/insurance-analytics-lakehouse.git)
+### Aspiring Data Engineer | Python | SQL | PySpark | Big Data
 
-- 🌱 I’m currently learning **Big Data Technologies**
+I'm a Computer Science graduate passionate about building data pipelines, working with large datasets, and exploring modern data engineering technologies.
 
-- 📫 How to reach me **kbhardwaj132003@gmail.com**
+- 🔭 Currently working on **[Insurance Analytics Lakehouse](https://github.com/KBhardwaj01/insurance-analytics-lakehouse)**
+- 🌱 Currently learning **PySpark, Big Data Technologies, Azure Databricks and Data Engineering**
+- 💡 Interested in **Data Engineering, Distributed Computing and Cloud Technologies**
+- 📫 Reach me at: **kbhardwaj132003@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+---
+
+## 🤝 Connect With Me
+
 <p align="left">
-<a href="https://linkedin.com/in/kartik bhardwaj" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kartik bhardwaj" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:kbhardwaj132003@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> </p>
+---
+
+## 🛠️ Languages and Tools
+
+### Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,java" />
+</p>
+
+### Data Engineering & Big Data
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=azure,docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" width="45" height="45" alt="Hadoop"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="45" height="45" alt="Apache"/>
+</p>
+
+### Databases & Data Analysis
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
+</p>
+
+### Development & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,flask,vscode" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Insurance Analytics Lakehouse
+**An end-to-end data engineering project**
+
+- Building a lakehouse architecture with Bronze, Silver and Gold layers.
+- Working with Azure Databricks and Azure Data Lake Storage Gen2.
+- Exploring data transformation, data quality and analytics workflows.
+
+**Tech Stack:** Python, PySpark, SQL, Azure Databricks, ADLS Gen2, Delta Lake
+
+🔗 [View Repository](https://github.com/KBhardwaj01/insurance-analytics-lakehouse)
+
+### 2. Parkinson's Disease Prediction
+**Machine Learning classification project**
+
+- Developed a machine learning model to predict Parkinson's disease.
+- Implemented an SVM classifier with approximately 90% accuracy.
+- Built an interactive application using Streamlit.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, SVM, Streamlit
+
+🔗 [View Repository](https://github.com/KBgit1/Parkinsons_Prediction_KB)
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KBhardwaj01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Kartik's GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBhardwaj01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KBhardwaj01&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+### 📈 Contribution & Commit Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KBhardwaj01&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Learning, building, and improving one commit at a time. 🚀</i>
+</p>
