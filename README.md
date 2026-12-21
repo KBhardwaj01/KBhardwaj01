@@ -91,6 +91,12 @@ I'm a Computer Science graduate passionate about building data pipelines, workin
   <img src="https://streak-stats.demolab.com?user=KBhardwaj01&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
+
+### 📊 LeetCode Stats
+[![LeetCode Stats](https://jacoblin.cool)](https://leetcode.com/u/thisisKB/)
+
+
+
 ### 📈 Contribution & Commit Activity
 
 <p align="center">
